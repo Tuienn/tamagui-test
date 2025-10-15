@@ -1,1 +1,5 @@
 tamagui-web.css
+android/
+.expo/
+.tamagui/
+ios/
